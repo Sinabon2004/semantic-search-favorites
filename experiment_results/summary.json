@@ -1,0 +1,25 @@
+{
+  "k": 5,
+  "corpus_size": 25,
+  "n_queries": 10,
+  "results": [
+    {
+      "method": "bm25",
+      "ndcg_at_5": 0.7365114569410943,
+      "mrr_at_5": 0.95,
+      "precision_at_5": 0.68
+    },
+    {
+      "method": "dense",
+      "ndcg_at_5": 0.6583807485233815,
+      "mrr_at_5": 0.9333333333333333,
+      "precision_at_5": 0.65
+    },
+    {
+      "method": "hybrid",
+      "ndcg_at_5": 0.8149143146710693,
+      "mrr_at_5": 1.0,
+      "precision_at_5": 0.7733333333333333
+    }
+  ]
+}
